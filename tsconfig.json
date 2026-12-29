@@ -1,6 +1,7 @@
 {
   "compilerOptions": {
     "target": "es2021",
+    "lib": ["es2022"],
     "module": "nodenext",
     "moduleResolution": "node16",
     "outDir": "./lib",
@@ -15,5 +16,5 @@
     "noImplicitOverride": true,
     "noPropertyAccessFromIndexSignature": true
   },
-  "include": ["src"]
+  "include": ["src", "scripts"]
 }
